@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+pydantic
+openai
+numpy
+streamlit
+python-dotenv
